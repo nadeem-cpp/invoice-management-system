@@ -228,4 +228,8 @@ invoices.db-*
 
 # Excel backups
 backups/
+
+# Desktop app: PyInstaller spec is ours; secret key made on first run
+!installer/*.spec
+secret.key
 !frontend/src/lib/

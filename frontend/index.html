@@ -18,6 +18,9 @@
         var t = localStorage.getItem("theme");
         if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         if (t === "dark") document.documentElement.classList.add("dark");
+        // Label language (src/lib/labels.ts)
+        var l = localStorage.getItem("label_lang");
+        document.documentElement.dataset.labels = l === "en" || l === "ur" ? l : "both";
       } catch (e) {}
     </script>
   </head>

@@ -118,12 +118,12 @@ export default function Invoices() {
             <thead>
               <tr className="border-b border-line text-left text-xs uppercase tracking-wide text-ink-muted">
                 <Th>#</Th>
-                <Th>Customer <span lang="ur" className="ur-hint">نام</span></Th>
-                <Th>Date <span lang="ur" className="ur-hint">تاریخ</span></Th>
-                <Th right>Current <span lang="ur" className="ur-hint">موجودہ</span></Th>
-                <Th right>Total <span lang="ur" className="ur-hint">کل رقم</span></Th>
-                <Th right>Paid <span lang="ur" className="ur-hint">وصول</span></Th>
-                <Th right>Remaining <span lang="ur" className="ur-hint">بقایا</span></Th>
+                <Th><span className="lbl-en">Customer</span> <span lang="ur" className="ur-hint">نام</span></Th>
+                <Th><span className="lbl-en">Date</span> <span lang="ur" className="ur-hint">تاریخ</span></Th>
+                <Th right><span className="lbl-en">Current</span> <span lang="ur" className="ur-hint">موجودہ</span></Th>
+                <Th right><span className="lbl-en">Total</span> <span lang="ur" className="ur-hint">کل رقم</span></Th>
+                <Th right><span className="lbl-en">Paid</span> <span lang="ur" className="ur-hint">وصول</span></Th>
+                <Th right><span className="lbl-en">Remaining</span> <span lang="ur" className="ur-hint">بقایا</span></Th>
                 <Th>Status</Th>
                 <Th right>Actions</Th>
               </tr>

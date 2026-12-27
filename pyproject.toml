@@ -1,7 +1,7 @@
-[project]
+﻿[project]
 name = "invoice-management-system"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.1"
+description = "Invoice manager: FastAPI + SQLite backend with a React frontend, packaged as a Windows desktop app"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
@@ -26,6 +26,9 @@ asyncio_default_test_loop_scope = "session"
 testpaths = ["tests"]
 
 [dependency-groups]
+build = [
+    "pyinstaller>=6.22.3",
+]
 dev = [
     "httpx>=0.29.0",
     "pytest>=9.2.0",

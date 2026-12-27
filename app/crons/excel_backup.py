@@ -291,7 +291,8 @@ async def run_backup(backup_dir: Path, *, day: dt.date | None = None, full: bool
     since = read_last_run(backup_dir) if incremental else None
 
     invoices = await load_invoices(day=day, since=since)
-    report = write_backup(backup_dir, invoices, dt.datetime.now().replace(microsecond=0))
+    # Writing workbooks is blocking file work: keep it off the event loop when run inside the server.
+    report = await asyncio.to_thread(write_backup, backup_dir, invoices, dt.datetime.now().replace(microsecond=0))
 
     # Move the "last run" mark only when every file was written; otherwise the next run retries.
     if incremental and not report.errors:

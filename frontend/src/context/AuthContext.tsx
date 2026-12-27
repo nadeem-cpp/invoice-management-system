@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from "react-router";
 import { clearToken, getToken } from "../lib/api";
 
 // Paths that don't need a login (was publicPaths in the old middleware.ts).
-const PUBLIC_PATHS = ["/", "/auth/login", "/auth/signup", "/sample"];
+const PUBLIC_PATHS = ["/", "/auth/login", "/auth/signup", "/setup"];
 
 function isPublic(pathname: string) {
   const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;

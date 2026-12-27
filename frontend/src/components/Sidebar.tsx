@@ -5,6 +5,7 @@ import { useSettings } from "@/context/SettingsContext";
 import { clearToken } from "@/lib/api";
 import { firstCapitalLetter } from "@/lib/utils";
 import CompanyAvatar from "./CompanyAvatar";
+import LabelToggle from "./LabelToggle";
 import ThemeToggle from "./ThemeToggle";
 
 type NavItem = { to: string; label: string; ur: string; icon: IconType };
@@ -60,8 +61,8 @@ export default function Sidebar({ onClose }: { onClose?: () => void }) {
             {({ isActive }) => (
               <>
                 <Icon className={`text-xl ${isActive ? "text-brand-ink" : "text-ink-subtle group-hover:text-ink"}`} />
-                <span className="flex-1">{label}</span>
-                <span lang="ur" className="ur-hint leading-none">
+                <span className="lbl-en flex-1">{label}</span>
+                <span lang="ur" className="ur-hint ml-auto leading-none">
                   {ur}
                 </span>
               </>
@@ -72,6 +73,7 @@ export default function Sidebar({ onClose }: { onClose?: () => void }) {
 
       {/* Footer */}
       <div className="space-y-1 border-t border-line p-3">
+        <LabelToggle />
         <ThemeToggle className="w-full justify-start" />
         <button onClick={logout} className="btn-ghost w-full justify-start text-ink-muted hover:text-danger">
           <MdLogout className="text-xl" />

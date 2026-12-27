@@ -49,7 +49,7 @@ async def test_settings_roundtrip(client):
         "name": "alpha traders",
         "email": "a@example.com",
         "address": "",
-        "contacts": ["03xxxxxxxx", ""],
+        "contacts": ["", ""],
         "logo": None,
     }
     resp = await client.put(

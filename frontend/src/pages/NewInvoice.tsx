@@ -162,10 +162,10 @@ export default function NewInvoice() {
             <div className="overflow-x-auto">
               <div className="min-w-[36rem] p-5">
                 <div className={`${COLUMNS} pb-2 text-xs font-semibold uppercase tracking-wide text-ink-muted`}>
-                  <span>Qty <span lang="ur" className="ur-hint">تعداد</span></span>
-                  <span>Item <span lang="ur" className="ur-hint">تفصیل</span></span>
-                  <span>Rate <span lang="ur" className="ur-hint">ریٹ</span></span>
-                  <span className="text-right">Amount <span lang="ur" className="ur-hint">رقم</span></span>
+                  <span><span className="lbl-en">Qty</span> <span lang="ur" className="ur-hint">تعداد</span></span>
+                  <span><span className="lbl-en">Item</span> <span lang="ur" className="ur-hint">تفصیل</span></span>
+                  <span><span className="lbl-en">Rate</span> <span lang="ur" className="ur-hint">ریٹ</span></span>
+                  <span className="text-right"><span className="lbl-en">Amount</span> <span lang="ur" className="ur-hint">رقم</span></span>
                   <span />
                 </div>
                 <div className="space-y-2">
@@ -261,7 +261,7 @@ export default function NewInvoice() {
                   />
                 </div>
                 <div>
-                  <FieldLabel en="Paid on" htmlFor="paid-date" />
+                  <FieldLabel en="Paid on" ur="تاریخ" htmlFor="paid-date" />
                   <input id="paid-date" type="date" className="input" value={paidAmountDate} onChange={(e) => setPaidAmountDate(e.target.value)} />
                 </div>
               </div>
@@ -291,7 +291,7 @@ function SummaryRow({ en, ur, value, strong, tone }: { en: string; ur: string; v
   return (
     <div className="flex items-center justify-between gap-3">
       <p className={`text-sm ${strong ? "font-semibold text-ink" : "text-ink-muted"}`}>
-        {en}
+        <span className="lbl-en">{en}</span>
         <span lang="ur" className="ur-hint ml-2">
           {ur}
         </span>

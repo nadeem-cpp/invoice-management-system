@@ -120,10 +120,10 @@ export default function Items() {
             <thead>
               <tr className="border-b border-line text-left text-xs uppercase tracking-wide text-ink-muted">
                 <th className="px-4 py-3 font-semibold">
-                  Item <span lang="ur" className="ur-hint">تفصیل</span>
+                  <span className="lbl-en">Item</span> <span lang="ur" className="ur-hint">تفصیل</span>
                 </th>
                 <th className="px-4 py-3 text-right font-semibold">
-                  Rate <span lang="ur" className="ur-hint">ریٹ</span>
+                  <span className="lbl-en">Rate</span> <span lang="ur" className="ur-hint">ریٹ</span>
                 </th>
                 <th className="w-28 px-4 py-3 text-right font-semibold">Actions</th>
               </tr>

@@ -122,6 +122,7 @@ export default function Settings() {
                   id={`contact-${index}`}
                   type="tel"
                   className="input"
+                  placeholder="e.g. 0300-1234567"
                   value={contact || ""}
                   onChange={(e) => update({ contacts: form.contacts.map((c, i) => (i === index ? e.target.value : c)) })}
                 />

@@ -103,6 +103,18 @@
   .ur-hint {
     @apply text-sm font-normal normal-case tracking-normal text-ink-muted;
   }
+
+  /* Label language switch (src/lib/labels.ts): hide the other language. */
+  [data-labels="en"] .ur-hint {
+    display: none !important;
+  }
+  [data-labels="ur"] .lbl-en {
+    display: none !important;
+  }
+  /* Urdu-only: the Urdu label is the label now, so a little larger and easier to read. */
+  [data-labels="ur"] .ur-hint {
+    @apply text-base text-ink;
+  }
 }
 
 input[type="number"]::-webkit-inner-spin-button {

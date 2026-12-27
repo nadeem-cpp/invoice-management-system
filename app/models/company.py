@@ -12,7 +12,8 @@ from app.db.base import Base
 
 
 def default_contacts() -> list[str]:
-    return ["03xxxxxxxx", ""]
+    # Two empty phone slots, filled in on the setup screen or in Settings.
+    return ["", ""]
 
 
 class Company(Base):

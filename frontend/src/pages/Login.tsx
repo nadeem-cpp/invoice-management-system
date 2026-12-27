@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Navigate } from "react-router";
+import { useEffect, useState } from "react";
+import { Navigate, useNavigate } from "react-router";
 import { IoEyeOffOutline, IoEyeOutline } from "react-icons/io5";
 import { useAuth } from "@/context/AuthContext";
 import { useSettings } from "@/context/SettingsContext";
@@ -17,6 +17,14 @@ export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
+
+  // Fresh install with no company yet: go to the one-time setup page.
+  useEffect(() => {
+    apiFetch<{ needsSetup: boolean }>("/api/setup")
+      .then((r) => r.needsSetup && navigate("/setup", { replace: true }))
+      .catch(() => {});
+  }, [navigate]);
 
   if (ready && loggedIn) return <Navigate to="/dashboard" replace />;
 

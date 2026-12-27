@@ -6,6 +6,7 @@ import AppLayout from "./layouts/AppLayout";
 import PublicLayout from "./layouts/PublicLayout";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
+import Setup from "./pages/Setup";
 import NewInvoice from "./pages/NewInvoice";
 import Invoices from "./pages/Invoices";
 import Items from "./pages/Items";
@@ -27,6 +28,7 @@ export default function App() {
           <Route element={<PublicLayout />}>
             <Route path="auth/login" element={<Login />} />
             <Route path="auth/signup" element={<Signup />} />
+            <Route path="setup" element={<Setup />} />
           </Route>
           <Route element={<AppLayout />}>
             <Route path="dashboard" element={<NewInvoice />} />
